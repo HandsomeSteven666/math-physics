@@ -1,2 +1,16 @@
 # math-physics
-An archive of paused mathematical physics projects, with partial results and reproducibility materials.
+
+A research archive of four **unfinished** projects in mathematical physics. This snapshot does not claim a solution to any of the four original problems. Work on these projects was stopped on 19 December 2026. The archive keeps checked partial results, their limits, and selected reproduction materials; it is not peer-reviewed.
+
+| Project | Retained partial result |
+| --- | --- |
+| [N11 · Werner-state locality](N11-werner-locality/) | Strictly certified lower bound on the critical visibility, about 0.6919398951. No exact threshold. |
+| [N18 · One-bit simulation](N18-one-bit-simulation/) | Arbitrary binary local projective measurements for the certified Schmidt range. No result for all weights. |
+| [N22 · Projective simulation of POVMs](N22-projective-simulation/) | Continuous certificate for a restricted six-outcome four-dimensional family. No global optimum. |
+| [F19 · Wigner–Husimi bound](F19-wigner-husimi-bound/) | Bounds on two separated intervals for two-coherent-state spans. No general proof or counterexample. |
+
+## 中文索引
+
+以上四个原题均未闭合，现已停止攻关。每个目录单独注明了已验证的范围、尚未解决的部分和复现说明。现有独立仓库不合并历史、不覆盖原文件。
+
+[Grechuk 立方数与强幂数](https://github.com/HandsomeSteven666/grechuk-powerful-cube-minus-one) 已另行归档，原题也未闭合。
