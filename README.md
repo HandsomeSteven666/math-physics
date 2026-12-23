@@ -14,3 +14,7 @@ A research archive of four **unfinished** projects in mathematical physics. This
 以上四个原题均未闭合，现已停止攻关。每个目录单独注明了已验证的范围、尚未解决的部分和复现说明。现有独立仓库不合并历史、不覆盖原文件。
 
 [Grechuk 立方数与强幂数](https://github.com/HandsomeSteven666/grechuk-powerful-cube-minus-one) 已另行归档，原题也未闭合。
+
+## Continuing research
+
+- [Erdős Problem 810 · Rainbow four-cycles](erdos-810-rainbow-c4/) — partial results and restricted constructions. Original problem remains open; research continues.
