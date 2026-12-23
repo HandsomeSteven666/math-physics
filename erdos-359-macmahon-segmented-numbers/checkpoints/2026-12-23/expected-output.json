@@ -1,0 +1,330 @@
+{
+  "candidates": 34,
+  "excluded": 32,
+  "survivors": [
+    "0101010",
+    "1010101"
+  ],
+  "contradictions": [
+    {
+      "word": "1111111",
+      "conflict": {
+        "scale": 36,
+        "offset": -64,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1111110",
+      "conflict": {
+        "scale": 36,
+        "offset": -64,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1111101",
+      "conflict": {
+        "scale": 12,
+        "offset": 17,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1111011",
+      "conflict": {
+        "scale": 12,
+        "offset": 5,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1111010",
+      "conflict": {
+        "scale": 12,
+        "offset": 5,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1110111",
+      "conflict": {
+        "scale": 12,
+        "offset": -7,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1110110",
+      "conflict": {
+        "scale": 12,
+        "offset": -7,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1110101",
+      "conflict": {
+        "scale": 12,
+        "offset": -7,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1101111",
+      "conflict": {
+        "scale": 12,
+        "offset": -19,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1101110",
+      "conflict": {
+        "scale": 12,
+        "offset": -19,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1101101",
+      "conflict": {
+        "scale": 12,
+        "offset": -19,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1101011",
+      "conflict": {
+        "scale": 12,
+        "offset": -19,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1101010",
+      "conflict": {
+        "scale": 12,
+        "offset": -19,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1011111",
+      "conflict": {
+        "scale": 12,
+        "offset": -16,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1011110",
+      "conflict": {
+        "scale": 12,
+        "offset": -16,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1011101",
+      "conflict": {
+        "scale": 12,
+        "offset": -16,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1011011",
+      "conflict": {
+        "scale": 12,
+        "offset": -16,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1011010",
+      "conflict": {
+        "scale": 12,
+        "offset": -16,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1010111",
+      "conflict": {
+        "scale": 12,
+        "offset": 8,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "1010110",
+      "conflict": {
+        "scale": 12,
+        "offset": 8,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0111111",
+      "conflict": {
+        "scale": 36,
+        "offset": -28,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0111110",
+      "conflict": {
+        "scale": 36,
+        "offset": -28,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0111101",
+      "conflict": {
+        "scale": 12,
+        "offset": 17,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0111011",
+      "conflict": {
+        "scale": 12,
+        "offset": 5,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0111010",
+      "conflict": {
+        "scale": 12,
+        "offset": 5,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0110111",
+      "conflict": {
+        "scale": 12,
+        "offset": -7,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0110110",
+      "conflict": {
+        "scale": 12,
+        "offset": -7,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0110101",
+      "conflict": {
+        "scale": 12,
+        "offset": -7,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0101111",
+      "conflict": {
+        "scale": 12,
+        "offset": -4,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0101110",
+      "conflict": {
+        "scale": 12,
+        "offset": -4,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0101101",
+      "conflict": {
+        "scale": 12,
+        "offset": -4,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    },
+    {
+      "word": "0101011",
+      "conflict": {
+        "scale": 12,
+        "offset": 20,
+        "existing": -1,
+        "attempt": 1,
+        "reason": "neighbor of a hole"
+      }
+    }
+  ]
+}
