@@ -1,0 +1,75 @@
+{
+  "X": 500000,
+  "n": 110808,
+  "m": 587,
+  "Pm": 498939,
+  "certified": 5871,
+  "sums": [
+    57164,
+    604310,
+    6707420
+  ],
+  "moments": [
+    509612,
+    7268418,
+    155732072
+  ],
+  "max": 46,
+  "arg": 474628,
+  "rows": [
+    {
+      "e": 100,
+      "a": 274,
+      "P": 12940,
+      "L": 11,
+      "certificateCount": 6,
+      "lower": 5,
+      "actualPrefixExtra": 15
+    },
+    {
+      "e": 200,
+      "a": 556,
+      "P": 54189,
+      "L": 16,
+      "certificateCount": 9,
+      "lower": 7,
+      "actualPrefixExtra": 22
+    },
+    {
+      "e": 300,
+      "a": 853,
+      "P": 124273,
+      "L": 20,
+      "certificateCount": 11,
+      "lower": 9,
+      "actualPrefixExtra": 27
+    },
+    {
+      "e": 400,
+      "a": 1157,
+      "P": 225267,
+      "L": 23,
+      "certificateCount": 12,
+      "lower": 11,
+      "actualPrefixExtra": 32
+    },
+    {
+      "e": 500,
+      "a": 1477,
+      "P": 357531,
+      "L": 26,
+      "certificateCount": 14,
+      "lower": 12,
+      "actualPrefixExtra": 35
+    },
+    {
+      "e": 587,
+      "a": 1758,
+      "P": 498939,
+      "L": 28,
+      "certificateCount": 15,
+      "lower": 13,
+      "actualPrefixExtra": 39
+    }
+  ]
+}

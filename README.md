@@ -18,3 +18,10 @@ A research archive of four **unfinished** projects in mathematical physics. This
 ## Continuing research
 
 - [Erdős Problem 810 · Rainbow four-cycles](erdos-810-rainbow-c4/) — partial results and restricted constructions. Original problem remains open; research continues.
+
+## Erdős research snapshots — 24 December 2026
+
+- [Erdős #810 — selected structural results and finite checks](erdos-810-rainbow-c4/stage-report-2026-12-24/README.md). The original problem remains open.
+- [Erdős #359 — partial results and verification programs](erdos-359-macmahon-segmented-numbers/stage-report-2026-12-24/partial-results.md). Neither original limit is established.
+
+The earlier project archives remain unchanged.
