@@ -1,0 +1,4 @@
+base 192 8830 384 P5 4825
+base 192 best residual 0 actual lifted P5 0
+base 384 35215 384 P5 156670
+base 384 best residual 3588 actual lifted P5 7176

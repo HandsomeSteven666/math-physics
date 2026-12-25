@@ -1,0 +1,1 @@
+400 actual legal boards, 3782202 four-triple sets, 779 alternating paths matched; all pair and codegree bounds passed

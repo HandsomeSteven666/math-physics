@@ -1,0 +1,14 @@
+6 3 m 18 forms 8 all-one True odd witness size 0
+8 4 m 32 forms 31 all-one True odd witness size 0
+10 5 m 50 forms 68 all-one True odd witness size 0
+12 6 m 72 forms 126 all-one False odd witness size 7
+14 7 m 98 forms 219 all-one False odd witness size 7
+16 8 m 128 forms 353 all-one False odd witness size 7
+24 8 m 192 forms 333 all-one False odd witness size 9
+32 8 m 256 forms 326 all-one False odd witness size 7
+32 12 m 384 forms 1185 all-one False odd witness size 7
+48 16 m 768 forms 2990 all-one False odd witness size 7
+64 16 m 1024 forms 3001 all-one False odd witness size 7
+64 20 m 1280 forms 6083 all-one False odd witness size 9
+literal odd-witness verification passed
+abstract spread clauses unsatisfiable on all 16 vectors

@@ -1,0 +1,2 @@
+repaired 192 deleted 0 retained 8830 literal lifted triples 17660 vertex bound 1536 P5 0
+repaired 384 deleted 2053 retained 33162 literal lifted triples 66324 vertex bound 2304 P5 0

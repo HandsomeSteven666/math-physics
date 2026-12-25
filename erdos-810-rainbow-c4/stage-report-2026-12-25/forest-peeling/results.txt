@@ -1,0 +1,9 @@
+R341 side 192 P5 4825 initial/local vertices 8 384 fixed-neighbour inconsistent 0 peeled 11 core paths 4601 bad before/after 0 0
+R341 side 384 P5 156670 initial/local vertices 0 768 fixed-neighbour inconsistent 768 peeled 0 core paths 156670 bad before/after 3588 3588
+medium-d8 side 24 P5 88 initial/local vertices 17 48 fixed-neighbour inconsistent 0 peeled 48 core paths 0 bad before/after 0 0
+medium-d8 side 32 P5 59 initial/local vertices 44 62 fixed-neighbour inconsistent 0 peeled 62 core paths 0 bad before/after 0 0
+medium-d12 side 32 P5 355 initial/local vertices 1 64 fixed-neighbour inconsistent 0 peeled 1 core paths 344 bad before/after 0 0
+medium-d16 side 48 P5 765 initial/local vertices 0 96 fixed-neighbour inconsistent 0 peeled 0 core paths 765 bad before/after 0 0
+medium-d16 side 64 P5 606 initial/local vertices 13 128 fixed-neighbour inconsistent 0 peeled 21 core paths 429 bad before/after 0 0
+medium-d20 side 64 P5 1544 initial/local vertices 0 128 fixed-neighbour inconsistent 0 peeled 0 core paths 1544 bad before/after 0 0
+single-actual-P5 side 3 P5 1 initial/local vertices 3 3 fixed-neighbour inconsistent 0 peeled 3 core paths 0 bad before/after 1 0

@@ -1,0 +1,1 @@
+718 arbitrarily recoloured product supports; 486 meeting original colour budget; all factor projections, covers and hole bounds verified

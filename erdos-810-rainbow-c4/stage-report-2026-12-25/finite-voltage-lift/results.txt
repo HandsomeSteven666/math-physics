@@ -1,0 +1,7 @@
+30 actual base boards, 203 actual P5 forms verified vs lifted paths; 30 verified F2 assignments (not universal proof)
+known actual half-density 6 P5 0 F2 found True
+known actual half-density 8 P5 11 F2 found True
+known actual half-density 10 P5 24 F2 found True
+known actual half-density 12 P5 44 F2 found True
+known actual half-density 14 P5 92 F2 found True
+known actual half-density 16 P5 146 F2 found True

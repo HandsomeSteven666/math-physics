@@ -25,3 +25,10 @@ A research archive of four **unfinished** projects in mathematical physics. This
 - [Erdős #359 — partial results and verification programs](erdos-359-macmahon-segmented-numbers/stage-report-2026-12-24/partial-results.md). Neither original limit is established.
 
 The earlier project archives remain unchanged.
+
+## Erdős research snapshots — 25 December 2026
+
+- [Erdős #810 — structural obstructions and finite constructions](erdos-810-rainbow-c4/stage-report-2026-12-25/README.md). The original problem remains open.
+- [Erdős #359 — pointwise and logarithmic-density estimates, cut loads and reflected support](erdos-359-macmahon-segmented-numbers/stage-report-2026-12-25/README.md). Both original limits remain open.
+
+These checkpoints retain the earlier reports and do not claim independent peer review or formal verification.
