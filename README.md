@@ -32,3 +32,10 @@ The earlier project archives remain unchanged.
 - [Erdős #359 — pointwise and logarithmic-density estimates, cut loads and reflected support](erdos-359-macmahon-segmented-numbers/stage-report-2026-12-25/README.md). Both original limits remain open.
 
 These checkpoints retain the earlier reports and do not claim independent peer review or formal verification.
+
+## Erdős research snapshots — 26 December 2026
+
+- [Erdős #810 — structural results, actual hole witnesses, and finite checks](erdos-810-rainbow-c4/stage-report-2026-12-26/README.md). The unrestricted problem remains open.
+- [Erdős #359 — weighted recovery, finite-word ranks, and alignment geometry](erdos-359-macmahon-segmented-numbers/stage-report-2026-12-26/README.md). Both original limits remain open.
+
+Earlier reports remain unchanged. These are selected, AI-assisted research notes with exact finite diagnostics, not complete solutions or independently peer-reviewed papers.

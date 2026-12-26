@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict';let seed=4241;const rand=m=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)%m);let boards=0,colors=0,hadamard=0;
+function rank(M,p){let A=M.map(r=>r.slice()),m=A.length,n=A[0].length,k=0;let mod=x=>((x%p)+p)%p;for(let j=0;j<n&&k<m;j++){let i=A.findIndex((r,i)=>i>=k&&r[j]!==0);if(i<0)continue;[A[i],A[k]]=[A[k],A[i]];let a=A[k][j];for(let i=k+1;i<m;i++){let b=A[i][j];for(let l=j;l<n;l++)A[i][l]=mod(a*A[i][l]-b*A[k][l]);}k++;}return k;}
+for(let z=0;z<220;z++){let n=5+rand(18),K=n*2,M=Array.from({length:n},()=>Array(n).fill(-1));for(let t=0;t<n*n*3;t++){let i=rand(n),j=rand(n),a=rand(K);if(M[i][j]>=0||M[i].includes(a)||M.some(r=>r[j]===a))continue;M[i][j]=a;let ok=true;for(let r=0;r<n;r++)if(r!==i)for(let c=0;c<n;c++)if(c!==j&&M[i][c]>=0&&M[r][j]>=0&&M[r][c]>=0&&new Set([a,M[i][c],M[r][j],M[r][c]]).size<4)ok=false;if(!ok)M[i][j]=-1;}
+ let H=M.map(row=>row.map(x=>+(x>=0))),r2=rank(H,2),r3=rank(H,3),r101=rank(H,101);
+for(let a=0;a<K;a++){let e=[];for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(M[i][j]===a)e.push([i,j]);if(!e.length)continue;assert(e.length<=r2*r2&&e.length<=r3*r3&&e.length<=r101*r101);for(let i=0;i<e.length;i++)for(let j=0;j<e.length;j++){assert.equal(H[e[i][0]][e[j][1]]*H[e[j][0]][e[i][1]],+(i===j));hadamard++;}colors++;}boards++;}
+console.log({boards,colors,hadamard});

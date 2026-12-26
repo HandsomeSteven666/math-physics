@@ -1,0 +1,23 @@
+=== r498-shadows.mjs
+{ profiles: 540, pairs: 307620, weights: 1080 }
+=== r500-energy.mjs
+{ profiles: 29, quadruples: 2016, triangles: 87552 }
+=== r503-witness.mjs
+{ profiles: 160, witnesses: 10967, subsets: 7214, maxT: 3 }
+=== r505-rank.mjs
+{ boards: 220, colors: 5720, hadamard: 94278 }
+=== r511-hall.mjs
+{ boards: 220, tests: 122276, hall: 1068 }
+=== r512-blocking.mjs
+{ boards: 120, holes: 12212, flags: 6255, checks: 61060 }
+=== r513-seed.mjs
+{
+  boards: 120,
+  holes: 12212,
+  flags: 6255,
+  checks: 61060,
+  pairs: 30855,
+  seeds: 10193
+}
+=== r514-reflection.mjs
+{ cycles: 152, paths: 3344, forced: 67430 }

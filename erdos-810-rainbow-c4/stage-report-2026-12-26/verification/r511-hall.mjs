@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';let seed=793;const rand=m=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)%m);let boards=0,tests=0,hall=0;
+function valid(M){for(let i=0;i<M.length;i++)for(let j=i+1;j<M.length;j++)for(let c=0;c<M[i].length;c++)for(let d=c+1;d<M[i].length;d++){let v=[M[i][c],M[i][d],M[j][c],M[j][d]];if(v.every(a=>a>=0)&&new Set(v).size<4)return false;}for(let i=0;i<M.length;i++){let s=M[i].filter(a=>a>=0);if(s.length!==new Set(s).size)return false;}for(let c=0;c<M[0].length;c++){let s=M.map(r=>r[c]).filter(a=>a>=0);if(s.length!==new Set(s).size)return false;}return true;}
+for(let z=0;z<220;z++){let n=4+rand(3),K=2*n,M=Array.from({length:n-1},()=>Array(n).fill(-1));for(let i=0;i<n-1;i++)for(let j=0;j<n;j++)if(rand(3)){let a=rand(K);M[i][j]=a;if(!valid(M))M[i][j]=-1;}
+let C=Array.from({length:n},(_,c)=>c).filter(()=>rand(2)).slice(0,3);let U=Array.from({length:K},()=>new Set());for(let r of M)for(let d of C)if(r[d]>=0)for(let c of C)if(r[c]>=0)U[r[d]].add(c);
+let row=Array(n).fill(-1),any=false;function rec(i,used){if(i===C.length){let allowed=C.every(c=>!U[row[c]].has(c));let ok=valid([...M,row]);assert.equal(allowed,ok);tests++;if(ok)any=true;return;}for(let a=0;a<K;a++)if(!used.has(a)){used.add(a);row[C[i]]=a;rec(i+1,used);used.delete(a);row[C[i]]=-1;}}
+rec(0,new Set());let H=true;for(let m=1;m<(1<<C.length);m++){let S=C.filter((_,i)=>m>>i&1),avail=U.filter(u=>S.some(c=>!u.has(c))).length; if(avail<S.length)H=false;hall++;}assert.equal(any,H);boards++;}
+console.log({boards,tests,hall});
