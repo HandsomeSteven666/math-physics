@@ -39,3 +39,10 @@ These checkpoints retain the earlier reports and do not claim independent peer r
 - [Erdős #359 — weighted recovery, finite-word ranks, and alignment geometry](erdos-359-macmahon-segmented-numbers/stage-report-2026-12-26/README.md). Both original limits remain open.
 
 Earlier reports remain unchanged. These are selected, AI-assisted research notes with exact finite diagnostics, not complete solutions or independently peer-reviewed papers.
+
+## Erdős research snapshots — 28 December 2026
+
+- [Erdős #810 — reflection towers and endpoint quotients](erdos-810-rainbow-c4/stage-report-2026-12-28/README.md). The unrestricted problem remains open.
+- [Erdős #359 — cumulative coverage, arithmetic source restrictions, historical mask complexity, and modular leakage](erdos-359-macmahon-segmented-numbers/stage-report-2026-12-28/README.md). Both original limits remain open.
+
+These selected AI-assisted stage supplements include mathematical arguments and finite reproduction diagnostics. They do not claim independent review, formal verification, or complete solutions. All earlier archives remain unchanged.
