@@ -1,0 +1,79 @@
+# Selected earlier result — R1039
+
+Working proof and diagnostics, where included. The original problem remains open. Cross-references to round numbers refer to the research sequence; some intermediate lemmas are not reproduced in this selected snapshot. Do not interpret this as a standalone complete proof of the original conjecture.
+
+## R1039 (16:15–16:24:40): hereditary occupied-visible diffuse signed spectral mass of actual reflection operator
+
+This result concerns every hypothetical dense legal board, without high entropy, spectral mixing, perfect classes, or group structure. R990 already proved BOTH GLOBAL signed squared spectral tails beyond any linear number of modes, and negative Schur inertia; those are not new R1039 claims. New here: sharper pointwise one-sided spectral comparison, genuinely stronger **occupied principal compressions of both PSD spectral parts**, hereditary for EVERY positive-density subset of actual occupied cells, and local row second moments of actual signed spectral tails after removing O(n) modes. Results imply negative modes cannot be hidden mainly on holes, concentrated in bounded-dimensional macro/color space, or invisible to any dense family of physical anchors. No complementary upper bound to contradict these necessities.
+
+### 1. Actual geometry and hereditary reflection incidence
+
+Write original B, P_a its disjoint 0/1 partial permutation color matrices, E occupied, H ORIGINAL holes; size m,q. On n² physical states define
+ W_{(x,y),(u,v)}=Σ_a P_a(x,v)P_a(u,y).
+Entries 0/1 by actual color uniqueness, symmetric; trace m, squared Frobenius Σ_a d_a²≤n m≤n³. W[E,E]=I_m exactly by properness and rainbow full C4 (same row/col opposite repeat impossible too). Write C=W[E,H], D=W[H,H]. This is transposed orientation of M in R989; singular tails unchanged. For ANY occupied subset F⊂E, denote C_F=W[F,H].
+
+If |F|≥δ' n² with δ'>0 fixed, build tripartite pair shadows of ONLY actual F triples (row, col, original color), total vertices≤(2+C)n. Properness implies m_F edge-disjoint designated triangles. Ordinary triangle removal implies Ω_{δ',C}(n³) shadow triangles, of which only |F| designated. Every loose triangle consists of occupied source e=(x,y)∈F with actual color b, and a common color a≠b via actual anchors (x,v),(u,y)∈F. Properness gives u≠x,v≠y. If reflected h=(u,v) were occupied anywhere in ORIGINAL B, then full original C4 would contain repeated same a, impossible. Hence h∈ORIGINAL H, not merely absent from F. Unique (e,h) determines a by actual crossed anchors, so loose triangles inject into entries1 of C_F. Therefore C_F has ≥c(δ',C)n³ ones. Its row/col degrees≤q as W (one reflection per a), and every all-1 rectangle area≤q by R989: fixed opposite vertex makes each side physical matching of distinct rows/cols (actual properness); for all source rows and hole cols associated cross cells are occupied, forming a complete original rectangle, all its labels globally distinct by properness+rainbow. Thus R989 robust approximate real rank theorem applies to ANY F (uniform in F and n): for each fixed A>0, for all sufficiently large n,
+ τ_k(C_F)²:=Σ_{i>k} s_i(C_F)² ≥η(δ',C,A)n³
+ for all k≤floor(An), by monotonicity. Actual density of F, not q relative to |F| rows, supplies this original ambient scale. All further estimates are uniform in n-dependent F.
+
+### 2. PSD block inequality, one-sided pointwise sign comparison (R990 overlap clearly marked)
+
+Write W=W_+−W_- with W_± PSD spectral positive/negative magnitude parts; ||W_±||F≤||W||F≤n^{3/2}, including all principal compressed blocks (orthogonal left/right contractions). Any PSD block matrix [[A,B],[Bᵀ,D]] can be factored with row blocks X,Y: A=XXᵀ,D=YYᵀ,B=XYᵀ. Exact
+ ||B||F²=tr(XᵀX YᵀY)≤||A||F||D||F
+ by Hilbert-Schmidt Cauchy (nonzero singular/eigen values of XᵀX and XXᵀ same). No assumption entrywise positivity of PSD parts.
+
+R990 established both sign tails qualitatively via projecting away both occupied and hole restrictions of k top eigenvectors, costing rank2k. Sharper quantitative one-sided version: let W_-=N_top+N_tail top k negative magnitude eigenpairs and rest; Π on occupied F orthogonal to restrictions to F of top k negative eigenvectors, codim≤k. Then Π N_top[F,H]=0 and Π N_top[F,F]Π=0, so compressed W_+ block on F has A=Π+Π N_tail[F,F]Π, cross B=Π C_F+Π N_tail[F,H], other block D'=W_+[H,H] with ||D'||F≤n^{3/2}. Thus with x=||N_tail||F/n^{3/2},
+ τ_k(C_F)/n^{3/2} ≤ ||ΠC_F||F/n^{3/2} ≤ sqrt(n^{-1/2}+x)+x.
+Here (I−Π)C_F rank≤k, so first inequality by Eckart–Young; no projection needed on holes. Likewise use −W and top positive modes, F diagonal −I, norm bound n+||positive tail||F unchanged. This is a useful pointwise sharpening at SAME k, not a new qualitative global result. R990 global robust tails follow directly. Shifted Schur: if W has ≤k eigenvalues below −t (t≥0), W+tI has negative index≤k, and its Schur complement D+tI−CᵀC/(1+t) has that same negative index. On PSD complement Π_H of codim≤k,
+ τ_k(C)²≤tr(Π_H CᵀC Π_H)≤(1+t)(tr Π_H D+t rankΠ_H)≤(1+t)(n^{5/2}+t n²)
+ since Frobenius(D)≤n^{3/2}, Frobenius(Π_H)≤n. In particular t=o(√n) gives negative count/n→∞ already implied by R990; for fixed A, choosing tiny c_A gives >An eigenvalues below −c_A√n. Positive analog via R990 squared tail directly, not shifted Schur of −I.
+
+### 3. New hereditary occupied-visible compression theorem
+
+Let S_F=W_-[F,F], PSD. Since W[F,F]=I_F, W_+[F,F]=I_F+S_F exactly. For ANY orthogonal projection Π on coordinate space of F with codim≤k≤An, use PSD block inequality separately on W_- and W_+ restricted to F⊕H (then Π on F). Denote z=||Π S_F Π||F. We obtain
+ ||Π W_-[F,H]||F² ≤ z ||W_-[H,H]||F ≤ z n^{3/2},
+ ||Π W_+[F,H]||F² ≤ (z+√|F|)||W_+[H,H]||F ≤(z+n)n^{3/2}.
+Subtract cross blocks (C_F) and triangle:
+ τ_k(C_F) ≤ ||Π C_F||F ≤ n^{3/4}(sqrt(z)+sqrt(z+n)).
+Squaring inequality or using sqrt(z)≤sqrt(z+n) gives explicit
+ z ≥ τ_k(C_F)²/(4 n^{3/2})−n ≥ (η/4)n^{3/2}−n.
+In particular z≥(η/8)n^{3/2} for large n, uniformly every F≥δ'n² and every Π with codim≤An. Thus both occupied PSD blocks themselves have robust squared eigenvalue tails beyond An (choose Π excluding top k eigenvectors of S_F; for W_+[F,F]=I+S_F same eigenbasis and greater eigenvalues). Specifically tail≥η² n³/64 for S_F, and ≥same for W_+[F,F]. This is strictly stronger than R990 global sign tails: signed PSD mass remains visible on F itself, not just large somewhere in physical n²-state space. Even after removing palette indicator span, any O(n) feature subspace, any macro-coordinate modes, etc., there is Ω(n³) compressed squared signed mass physically supported on any dense F. We do not assert negative Rayleigh on F (W[F,F]=I is positive, cancellation of both large spectral parts exact). This is about separate PSD parts and their compression, not spectrum of W[F,F].
+
+### 4. Actual local signed spectral tail moments on typical occupied anchors
+
+Fix A>0, k=floor(An). For either sign, let Q=W_±−top k eigenmagnitude PSD contribution (if fewer eigenvalues, discard all, impossible in dense case by theorem). In any F≥δ'n² choose Π on F orthogonal to restrictions of these removed actual global eigenvectors, codim≤k. Hence Π Q[F,F]Π=Π W_±[F,F]Π, norm≥η n^{3/2}/8 by §3 (positive block at least negative block in PSD order, Frobenius monotonic on PSD cone: tr((A+B)^2)≥tr A²). Contraction under projection and column restriction yields
+ Σ_{e∈F} (Q²)_{ee} = ||Q[F,all physical states]||F² ≥ ||Π Q[F,F]Π||F² ≥ (η²/64)n³.
+Consequently for each fixed γ>0, all but <γ n² occupied cells e have (Q²)_{ee}≥c_γ n, for suitable c_γ=c(γ,C,A)>0. Otherwise take ≥γ n² low-energy occupied cells as F, total <c_γ n·n², contradiction using δ'=γ. Both signs simultaneously by taking γ/2 individually. Each (Q²)_{ee} is actual signed spectral SECOND moment ∑ retained sign modes λ_i² |u_i(e)|², not a signed Rayleigh nor arbitrary approximate decomposition. Total all-sign untruncated moment (W²)_{ee}=row degree of W at e≤q≤Cn. Therefore a fixed positive fraction of the total second moment at almost all (arbitrarily fixed exceptional fraction) occupied anchors lies in diffuse SIGN-SPECIFIC globally rank-truncated spectrum. More precisely constants degrade with γ,A, cannot pass to γ→0 arbitrarily with n. Removing also all retained modes |λ|≤c'√n subtracts at most (c')² n per anchor by orthonormality. Choose (c')²<c_γ/2 to retain local energy ≥(c_γ/2)n on the intermediate-to-large band beyond top An on each sign. No stronger individual eigenvector localization conclusion.
+
+### 5. Small actual board perturbation and robustness
+
+If two actual proper boards differ in their label/occupancy at b cells, their full crossed-equality W matrices differ in at most 4nb entries: each affected anchor belongs to at most n old same-color ordered partners and n new ones; counting both orders ≤4nb, including diagonal loops harmless. Partial transpose is a permutation of entries. Thus ||W−W' ||F²≤4nb (binary entries). This transfers R990 global sign tail to any such edited W' when b=o(n²), and to arbitrary real symmetric Frobenius-o(n^{3/2}) error by spectral L2 Hoffman-Wielandt; or variational distance to PSD+rank k (no external eigen perturbation needed). For the NEW compression theorem, if edited W' itself still dense strict, apply §1–4 directly on its own occupied set. If edited W' illegal, cannot use W'[F,F]=I; no claim local compression directly transferred to illegal board. This separates genuine original geometry from arbitrary perturbations. 
+
+### 6. Actual replay and scope
+
+30 new strict boards n=4–6, total 305 actual C4, 3613 source-to-hole reflections counted across independently sampled occupied F subsets, 360 PSD block/visible projection checks, 720 sign-specific global-top removal and local row-energy checks PASS (numeric tol 1e−6). Jacobi symmetric eigensolver diagnostic only; analytic proof above exact. Actual occupied subset chosen randomly; no asymptotic inference from finite boards. LCG103901. Code:
+```js
+let seed=103901;const rnd=()=>((seed=Math.imul(seed,1664525)+1013904223|0)>>>0)/4294967296;const ck=(x,m)=>{if(!x)throw Error(m)},F2=A=>A.flat().reduce((s,z)=>s+z*z,0),cut=(A,I,J)=>I.map(i=>J.map(j=>A[i][j])),prod=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,z,k)=>s+z*B[k][j],0))),tr=A=>A[0].map((_,j)=>A.map(r=>r[j]));
+function jacobi(A){const n=A.length,V=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>+(i===j)));A=A.map(r=>r.slice());for(let it=0;it<100*n*n;it++){let p=0,q=1,mx=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.abs(A[i][j])>mx){mx=Math.abs(A[i][j]);p=i;q=j}if(mx<1e-10)break;let phi=.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(phi),s=Math.sin(phi),a=A[p][p],b=A[q][q],d=A[p][q];for(let i=0;i<n;i++)if(i!==p&&i!==q){let x=A[i][p],y=A[i][q];A[i][p]=A[p][i]=c*x-s*y;A[i][q]=A[q][i]=s*x+c*y}A[p][p]=c*c*a-2*c*s*d+s*s*b;A[q][q]=s*s*a+2*c*s*d+c*c*b;A[p][q]=A[q][p]=0;for(let i=0;i<n;i++){let x=V[i][p],y=V[i][q];V[i][p]=c*x-s*y;V[i][q]=s*x+c*y}}return {V,e:A.map((r,i)=>r[i])}}
+
+let boards=0,c4=0,reflections=0,projections=0,tails=0;
+for(let t=0;t<30;t++){let n=4+t%3,q=n+3,B=Array.from({length:n},()=>Array(n).fill(-1)),cells=[];for(let x=0;x<n;x++)for(let y=0;y<n;y++)cells.push([x,y]);for(let i=cells.length-1;i>0;i--){let j=Math.floor(rnd()*(i+1));[cells[i],cells[j]]=[cells[j],cells[i]]}for(let [x,y]of cells){if(rnd()<.08)continue;for(let a=0;a<q;a++){if(rnd()<.18||B[x].includes(a)||B.some(r=>r[y]===a))continue;let ok=true;for(let u=0;u<n;u++)for(let v=0;v<n;v++)if(x!==u&&y!==v&&B[x][v]>=0&&B[u][y]>=0&&B[u][v]>=0&&new Set([a,B[x][v],B[u][y],B[u][v]]).size<4)ok=false;if(ok){B[x][y]=a;break}}}
+for(let x=0;x<n;x++)for(let u=0;u<x;u++)for(let y=0;y<n;y++)for(let v=0;v<y;v++)if([B[x][y],B[x][v],B[u][y],B[u][v]].every(z=>z>=0)){c4++;ck(new Set([B[x][y],B[x][v],B[u][y],B[u][v]]).size===4,"strict")}
+let X=cells.filter(([x,y])=>B[x][y]>=0),Y=cells.filter(([x,y])=>B[x][y]<0),N=n*n,m=X.length,C=X.concat(Y),W=C.map(([x,y])=>C.map(([u,v])=>+(B[x][v]>=0&&B[x][v]===B[u][y]))),E=Array.from({length:m},(_,i)=>i),H=Array.from({length:N-m},(_,i)=>i+m),all=Array.from({length:N},(_,i)=>i),{V,e}=jacobi(W),P=V.map((r,i)=>V.map((s,j)=>e.reduce((a,z,k)=>a+Math.max(z,0)*r[k]*s[k],0))),M=V.map((r,i)=>V.map((s,j)=>e.reduce((a,z,k)=>a+Math.max(-z,0)*r[k]*s[k],0)));if(!H.length||m<2)continue;boards++;
+for(let i=0;i<N;i++)for(let j=0;j<N;j++){ck(Math.abs(P[i][j]-M[i][j]-W[i][j])<1e-6,"split");if(i<m&&j<m)ck(W[i][j]===+(i===j),"identity")}
+for(let z=0;z<12;z++){let F=E.filter(()=>rnd()<.7);if(F.length<2)continue;let CF=cut(W,F,H),SF=cut(M,F,F),TF=cut(P,F,F);reflections+=CF.flat().reduce((s,z)=>s+z,0);let U=jacobi(SF),k=Math.min(z%3,F.length-1),ix=Array.from({length:F.length},(_,i)=>i).sort((a,b)=>U.e[b]-U.e[a]).slice(k),Q=U.V.map((r,i)=>U.V.map((s,j)=>ix.reduce((a,l)=>a+r[l]*s[l],0)));let pc=prod(Q,CF),ss=prod(prod(Q,SF),Q),tt=prod(prod(Q,TF),Q),bp=prod(Q,cut(P,F,H)),bm=prod(Q,cut(M,F,H)),dp=cut(P,H,H),dm=cut(M,H,H);ck(F2(bp)<=Math.sqrt(F2(tt)*F2(dp))+1e-6&&F2(bm)<=Math.sqrt(F2(ss)*F2(dm))+1e-6,"block HS");ck(Math.sqrt(F2(pc))<=Math.sqrt(Math.sqrt(F2(ss)*F2(dm)))+Math.sqrt(Math.sqrt(F2(tt)*F2(dp)))+1e-6,"visible bound");projections++;
+for(let sign of [-1,1]){let ids=all.filter(i=>sign*e[i]>1e-8).sort((a,b)=>sign*(e[b]-e[a])),top=ids.slice(0,k),remain=ids.slice(k),R=V.map((r,i)=>V.map((s,j)=>remain.reduce((a,l)=>a+sign*e[l]*r[l]*s[l],0))),G=F.map(i=>top.map(l=>V[i][l])),basis=[];for(let j=0;j<top.length;j++){let a=G.map(r=>r[j]);for(let b of basis){let dot=a.reduce((s,z,i)=>s+z*b[i],0);a=a.map((z,i)=>z-dot*b[i])}let len=Math.hypot(...a);if(len>1e-8)basis.push(a.map(z=>z/len))}let Q2=F.map((_,i)=>F.map((_,j)=>+(i===j)-basis.reduce((s,b)=>s+b[i]*b[j],0))),S=sign<0?SF:TF,S0=prod(prod(Q2,S),Q2),R0=prod(prod(Q2,cut(R,F,F)),Q2);ck(F2(S0.map((r,i)=>r.map((z,j)=>z-R0[i][j])))<1e-7,"top projected");ck(F2(S0)<=F2(cut(R,F,all))+1e-6,"tail local row energy");tails++}
+}}
+text({boards,c4,reflections,projections,tails})
+```
+
+Remaining original OPEN. The hereditary occupied-visible diffuse spectrum is a new actual necessary structural theorem, not enough by itself: there is no established density-sensitive upper on W_±[F,F] beyond palette feature modes, and partial transpose rank q=O(n) does not restrict signed tails alone (R990 sparse gadget). Need exploit extra matching geometry to contradict visible mass, or pursue direct general construction/proof. 
+
+
+### R1039 addendum: exact upper comparison of occupied-visible negative PSD part with actual reflection Gram
+
+The new lower §3 has a complementary exact **Loewner upper comparison**, not merely total norm. For arbitrary occupied F (no density needed), W[F,F]=I_F and W[F,E\F]=0. Write |W|=W_++W_- (PSD), then |W|[F,F]=I_F+2 S_F. Since |W|²=W² and the off-block square contribution is PSD,
+ (I_F+2 S_F)² ≤ (W²)[F,F]=I_F+C_F C_Fᵀ.
+Equivalently 4(S_F+S_F²)≤C_F C_Fᵀ, with **original H only** in C_F. Taking Loewner-monotone positive square root gives
+ S_F ≤ [sqrt(I_F+C_F C_Fᵀ)−I_F]/2.
+Thus in same decreasing order each S_F eigenvalue s_i≤(sqrt(1+σ_i(C_F)²)−1)/2≤σ_i(C_F)/2. More directly for any physical row e∈F, 4(S_{ee}+(S_F²)_{ee})≤degree_C(e), and stronger Loewner inequality permits arbitrary test vector, not only diagonal sums. Global/locally robust lower spectral tail §3 therefore places S_F between reflection-dependent bounds for every macro F. This is exact spectral geometry, no assertion squaring arbitrary Loewner order (we take square root of an established square inequality). It does not yield contradiction because reflection Gram itself has necessary diffuse mass. Numerical replay can check identity by computing |W|=P+M from earlier exact eigen decomposition, verifying the difference as product of cross restrictions of |W|; the analytic identity follows by matrix multiplication, no extra empirical claim.
